@@ -11,6 +11,7 @@
 
 <body id="ima" class="bg-cover bg-center h-screen" style="background-image: url('Vista/imagenes/fondo 4.jpg');">
 
+  
   <div class="form-container">
     <h2 class="text-center text-primary mb-4">Crear Cuenta</h2>
 
@@ -56,6 +57,8 @@
       <input type="submit" class="btn btn-success w-100" value="Crear Cuenta">
     </form>
   </div>
+
+  
 
 </body>
 

@@ -1,0 +1,17 @@
+body {
+  background-image: url('Vista/imagenes/fondo.webp') , !important;
+
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+  backdrop-filter: brightness(0.9);
+}
+.form-container {
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 30px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}

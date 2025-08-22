@@ -9,6 +9,7 @@ return new class extends Migration
     /**
      * Run the migrations.
      */
+
     public function up(): void
     {
         Schema::create('usuarios', function (Blueprint $table) {
@@ -57,6 +58,7 @@ return new class extends Migration
             $table->string('nombre');
             $table->text('descripcion')->nullable();
             $table->decimal('precio', 10, 2);
+            $table->string('Foto');
             $table->timestamps();
         });
 
@@ -86,5 +88,22 @@ return new class extends Migration
             $table->decimal('precio', 10, 2);
             $table->timestamps();
         });
+    }
+
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('items_orden');
+        Schema::dropIfExists('ordenes');
+        Schema::dropIfExists('productos');
+        Schema::dropIfExists('servicios');
+        Schema::dropIfExists('rol_tiene_permisos');
+        Schema::dropIfExists('permisos');
+        Schema::dropIfExists('modelo_tiene_roles');
+        Schema::dropIfExists('roles');
+        Schema::dropIfExists('usuarios');
     }
 };
